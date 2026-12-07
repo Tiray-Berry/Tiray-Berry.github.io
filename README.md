@@ -1,7 +1,7 @@
 # Tiray-Berry.github.io
 
-# Title of Your Portfolio
-Introductory text
+# Tiray's Coding Compendium
+Howdy my name is Tiray and this is a page I've made to show off some of my works as I document my programming journey.
 
 ## My Website
 [Tiray's Demo Website](https://tiray-berry.github.io/JavaScriptDemoPage/)
