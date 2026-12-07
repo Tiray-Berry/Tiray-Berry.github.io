@@ -8,9 +8,9 @@ Introductory text
 
 
  
-## Project / Assignment title
+## Sonic or Knuckles Pixel Art Generator
 Description text
-* cool thing about it 1
+* 
 * cool thing about it 2
 * cool thing about it 3
  
